@@ -214,5 +214,41 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "uppi_dark",
+    "platform": "android",
+    "profile": "Passageiro brasileiro, 24 anos, usa modo escuro, navega rápido e compara preço no Combina.",
+    "goal": "Abrir o app da Uppi em Castanhal-PA, testar a barra inferior Liquid Glass, minimizar e expandir o card 'Para onde?', buscar um destino local, ajustar preço no Combina (+ e -), abrir Uppi Pay, Histórico e Ajustes.",
+    "locale": "pt-BR",
+    "geo": [-1.2939, -47.9265],
+    "device": {"name": "Pixel 7, Android 14 (Dark)", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
+  },
+  {
+    "id": "uppi_light",
+    "platform": "android",
+    "profile": "Passageira brasileira, 35 anos, usa modo claro e confere clareza de preços, mapas e carteira.",
+    "goal": "Explorar Home, mapa, busca de endereço, seleção de categorias (Uppi, Combina, Prioridade), Uppi Pay e Perfil no modo claro procurando problemas de contraste ou texto apagado.",
+    "locale": "pt-BR",
+    "geo": [-1.2939, -47.9265],
+    "device": {"name": "Pixel 7, Android 14 (Light)", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+  },
+  {
+    "id": "uppi_small",
+    "platform": "android",
+    "profile": "Passageira de 62 anos com celular de tela pequena e fonte ampliada (130%).",
+    "goal": "Testar todas as telas principais da Uppi em tela pequena + fonte grande verificando qualquer texto cortado, overflow horizontal, botão inacessível ou sobreposição no card do Combina.",
+    "locale": "pt-BR",
+    "geo": [-1.2939, -47.9265],
+    "device": {"name": "Nexus 5, Android 11 (130% font)", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "dark"}
+  },
+  {
+    "id": "uppi_flaky",
+    "platform": "android",
+    "profile": "Passageiro em internet móvel instável (3G/4G oscilando) no interior do Pará.",
+    "goal": "Abrir o app, navegar entre abas e abrir a tela de seleção de corrida verificando skeletons, flashes brancos no mapa, timeouts e recuperação de erro.",
+    "locale": "pt-BR",
+    "geo": [-1.2939, -47.9265],
+    "device": {"name": "Pixel 4, Android 11 (Flaky Net)", "profile": "pixel_4", "android_api": 30, "font_scale": 1.0, "theme": "dark", "network": "flaky"}
   }
 ]
